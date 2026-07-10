@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mulyadi & Linda</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #89c4ff 0%, #ffc3e1 50%, #c8a8ff 100%);
+      min-height: 100vh;
+      overflow: hidden;
+      color: #2d2d2d;
+      position: relative;
+    }
+
+    /* Efek bintang kilau background */
+    .stars {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+    }
+    .star {
+      position: absolute;
+      width: 2px; height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 3s infinite ease-in-out;
+      box-shadow: 0 0 6px #fff, 0 0 12px #ffc3e1;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Foto Mulyadi & Linda */
+    .photo-wrapper {
+      width: 180px; height: 180px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(45deg, #89c4ff, #ffc3e1);
+      margin-bottom: 20px;
+      animation: float 4s ease-in-out infinite;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    }
+    .photo {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #fff;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Countdown */
+    #countdown {
+      font-size: 4rem;
+      font-weight: bold;
+      color: #fff;
+      margin: 20px 0;
+      text-shadow: 0 2px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Efek ketik */
+    #typed-text {
+      font-size: 1.3rem;
+      color: #fff;
+      max-width: 600px;
+      min-height: 80px;
+      margin: 20px auto;
+      text-shadow: 0 1px 8px rgba(0,0,0,0.2);
+      line-height: 1.6;
+      display: none;
+    }
+    #typed-text::after {
+      content: '|';
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    /* Tombol musik */
+    .music-btn {
+      margin-top: 20px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 50px;
+      background: rgba(255,255,255,0.9);
+      color: #8a4fff;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: all 0.3s;
+      display: none;
+    }
+    .music-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0
